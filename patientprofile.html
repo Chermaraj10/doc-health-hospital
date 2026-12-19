@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
+    <link rel="stylesheet" href="./patient.css">
+</head>
+
+ <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>&ensp;Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section>
+        <div class="whole">
+<aside class="sidebar">
+    <ul class="menu-list">
+      <li>
+        <a href="./index.html"><i class="fa-solid fa-house"></i> <span>Customer Page</span></a>
+      </li>
+     
+      <li>
+        <a href="./dashboard.html"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+      </li>
+      <li>
+        <a href="./appoint.html "><i class="fa-regular fa-calendar-days"></i> <span>Appointments</span></a>
+      </li >
+      <li class="active">
+        <a href="./patientprofile.html"><i class="fa-solid fa-user-group"></i> <span>Patients</span></a>
+      </li>
+      <li>
+        <a href="doctor.html"><i class="fa-solid fa-user-doctor"></i> <span>Doctors & Staff</span></a>
+      </li>
+      <li>
+        <a href="departments.html"><i class="fa-solid fa-cubes"></i> <span>Departments</span></a>
+      </li>
+      <li>
+        <a href="./service.html"><i class="fa-solid fa-hand-holding-medical"></i> <span>Services & Packages</span></a>
+      </li>
+      <li>
+        <a href="./billing.html"><i class="fa-regular fa-credit-card"></i> <span>Billing & Insurance</span></a>
+      </li>
+      <li>
+        <a href="./pharmacy.html"><i class="fa-solid fa-capsules"></i> <span>Inventory & Pharmacy</span></a>
+      </li>
+      <li>
+        <a href="./report.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a>
+      </li>
+      <li>
+        <a href="./settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+      </li>
+    </ul>
+
+  </aside>
+
+
+  
+<div class="page">
+
+    <header class="hero">
+        <div>
+            <h2>Patients Management</h2>
+            <p>Comprehensive patient care, records, and engagement in one place.</p>
+        </div>
+        <div class="doctor">👨‍⚕️</div>
+    </header>
+
+    <section class="stats">
+        <div class="stat">
+            <span>♙</span>
+            <div><h3>1,248</h3><p>Total Patients</p><small>↑ 12%</small></div>
+        </div>
+        <div class="stat">
+            <span>🛏</span>
+            <div><h3>138</h3><p>Admitted</p><small>↑ 8%</small></div>
+        </div>
+        <div class="stat">
+            <span>✚</span>
+            <div><h3>982</h3><p>Outpatients</p><small>↑ 15%</small></div>
+        </div>
+        <div class="stat">
+            <span>♧</span>
+            <div><h3>128</h3><p>New This Month</p><small>↑ 19%</small></div>
+        </div>
+    </section>
+
+    <nav class="tabs">
+        <a class="active">All Patients</a>
+        <a>Admitted</a>
+        <a>Discharged</a>
+        <a>Follow-up</a>
+        <button>+ Add New Patient</button>
+    </nav>
+
+    <section class="filters">
+        <input type="search" placeholder="⌕  Search by Name, ID, Phone or Condition...">
+        <label>Department:
+            <select><option>All Departments</option></select>
+        </label>
+        <label>Status:
+            <select><option>All Status</option></select>
+        </label>
+        <button>☷</button>
+    </section>
+
+    <section class="table-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>Patient ID</th>
+                    <th>Patient Name</th>
+                    <th>Age / Gender</th>
+                    <th>Department</th>
+                    <th>Last Visit</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>AR1002401</td><td> Ravi Kumar</td><td>45 / Male</td>
+                    <td>Cardiology</td><td>05 Dec 2026</td><td><b class="tag admitted">Admitted</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002402</td><td> Meena Sharma</td><td>36 / Female</td>
+                    <td>Gynecology</td><td>05 Dec 2026</td><td><b class="tag discharged">Outpatient</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002403</td><td> Arjun Patel</td><td>58 / Male</td>
+                    <td>Orthopedics</td><td>04 Dec 2026</td><td><b class="tag discharged">Follow-up</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002404</td><td> Lakshmi N</td><td>27 / Female</td>
+                    <td>Neurology</td><td>04 Dec 2026</td><td><b class="tag discharged">Outpatient</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002405</td><td> Suresh N</td><td>29 / Male</td>
+                    <td>Gastroenterology</td><td>03 Dec 2026</td><td><b class="tag discharged">Discharged</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002406</td><td> Priya Menon</td><td>41 / Female</td>
+                    <td>Oncology</td><td>03 Dec 2026</td><td><b class="tag admitted">Admitted</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002407</td><td> Karthik Raj</td><td>33 / Male</td>
+                    <td>Pharmacology</td><td>02 Dec 2026</td><td><b class="tag discharged">Outpatient</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+                <tr>
+                    <td>AR1002408</td><td> Divya Selvan</td><td>50 / Female</td>
+                    <td>Dermatology</td><td>01 Dec 2026</td><td><b class="tag follow">Follow-up</b></td><td><a href="./patient.html">here</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="pagination">Showing 1–8 of 1,248 patients <span>‹　1　2　3　4　5　...　156　›</span></div>
+    </section>
+
+    <section class="bottom">
+
+        <div class="box">
+            <h3>Patient Demographics</h3>
+            <div class="demo">
+                <div class="pie">1,248<br><small>Patients</small></div>
+                <div class="legend">
+                    <p>● Male <b>48%</b></p>
+                    <p>● Female <b>46%</b></p>
+                    <p>● Other <b>6%</b></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>Patient Trend (Last 6 Months)</h3>
+            <div class="line-chart">
+                <svg viewBox="0 0 300 130" preserveAspectRatio="none">
+                    <g stroke="#e8ded2" stroke-width="1">
+                        <path d="M30 10 H295 M30 40 H295 M30 70 H295 M30 100 H295"/>
+                    </g>
+                    <polyline points="30,95 80,75 125,60 170,35 215,40 260,15 290,8"
+                    fill="none" stroke="#8b2735" stroke-width="3"/>
+                    <g fill="#8b2735">
+                        <circle cx="30" cy="95" r="4"/>
+                        <circle cx="80" cy="75" r="4"/>
+                        <circle cx="125" cy="60" r="4"/>
+                        <circle cx="170" cy="35" r="4"/>
+                        <circle cx="215" cy="40" r="4"/>
+                        <circle cx="260" cy="15" r="4"/>
+                        <circle cx="290" cy="8" r="4"/>
+                    </g>
+                </svg>
+                <div class="months"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>Top Departments (Patients)</h3>
+            <div class="depart">
+                <p>● Cardiology <b>24%</b></p>
+                <p>● Orthopedics <b>18%</b></p>
+                <p>● Gynecology <b>14%</b></p>
+                <p>● Neurology <b>12%</b></p>
+                <p>● Oncology <b>10%</b></p>
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+
+
+
+
+</section>

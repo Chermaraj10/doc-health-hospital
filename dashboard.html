@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <!--header-->
+    <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>&ensp;Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section>
+        <div class="whole">
+<aside class="sidebar">
+    <ul class="menu-list">
+      <li>
+        <a href="./index.html"><i class="fa-solid fa-house"></i> <span>Customer Page</span></a>
+      </li>
+     
+      <li class="active">
+        <a href="./dashboard.html"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+      </li>
+      <li>
+        <a href="./appoint.html "><i class="fa-regular fa-calendar-days"></i> <span>Appointments</span></a>
+      </li>
+      <li>
+        <a href="./patient.html"><i class="fa-solid fa-user-group"></i> <span>Patients</span></a>
+      </li>
+      <li>
+        <a href="./doctor.html"><i class="fa-solid fa-user-doctor"></i> <span>Doctors & Staff</span></a>
+      </li>
+      <li>
+        <a href="./departments.html"><i class="fa-solid fa-cubes"></i> <span>Departments</span></a>
+      </li>
+      <li>
+        <a href="./service.html"><i class="fa-solid fa-hand-holding-medical"></i> <span>Services & Packages</span></a>
+      </li>
+      <li>
+        <a href="./billing.html"><i class="fa-regular fa-credit-card"></i> <span>Billing & Insurance</span></a>
+      </li>
+      <li>
+        <a href="./pharmacy.html"><i class="fa-solid fa-capsules"></i> <span>Inventory & Pharmacy</span></a>
+      </li>
+      <li>
+        <a href="./report.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a>
+      </li>
+      <li>
+        <a href="./settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+      </li>
+    </ul>
+
+  </aside>
+
+
+   <main class="dashboard-main">
+
+
+
+    
+    <!--hero section-->
+
+    <section class="hero">
+
+      <div class="herosc">
+
+      </div>
+
+    </section>
+
+    <!-- Top Header Bar -->
+    <div class="topbar">
+      <div class="topbar-left">
+        <h1>Hospital Operations Overview</h1>
+        <p>Live clinical metrics, ward capacity & department status</p>
+      </div>
+      <div class="topbar-right">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search Patient ID, Doctor, Ward...">
+        </div>
+        <button class="emergency-badge">
+          <i class="fa-solid fa-truck-medical"></i> ER Live: 4 Active
+        </button>
+      </div>
+    </div>
+
+    <!-- 1. Key Clinical Metrics (4 KPI Cards) -->
+    <section class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-top">
+          <span class="metric-label">OPD Registrations (Today)</span>
+          <div class="icon-wrap teal"><i class="fa-solid fa-hospital-user"></i></div>
+        </div>
+        <h2 class="metric-value">318</h2>
+        <div class="metric-footer">
+          <span class="badge positive">+14.2%</span> vs yesterday
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-top">
+          <span class="metric-label">In-Patient Ward Occupancy</span>
+          <div class="icon-wrap blue"><i class="fa-solid fa-bed-pulse"></i></div>
+        </div>
+        <h2 class="metric-value">412 <small>/ 500</small></h2>
+        <div class="metric-footer">
+          <span class="badge neutral">82.4%</span> 88 Beds Available
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-top">
+          <span class="metric-label">ICU & Ventilator Units</span>
+          <div class="icon-wrap amber"><i class="fa-solid fa-heart-pulse"></i></div>
+        </div>
+        <h2 class="metric-value">34 <small>/ 40</small></h2>
+        <div class="metric-footer">
+          <span class="badge warning">High Load</span> 6 ICU Beds Free
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-top">
+          <span class="metric-label">Scheduled Surgeries</span>
+          <div class="icon-wrap purple"><i class="fa-solid fa-stethoscope"></i></div>
+        </div>
+        <h2 class="metric-value">19</h2>
+        <div class="metric-footer">
+          <span class="badge positive">11 Completed</span> 4 In-OT Now
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Middle Analytics Section: Ward Capacity & Department Load -->
+    <section class="analytics-grid">
+      <!-- Ward-wise Bed Availability -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Ward-Wise Bed Allocation</h3>
+          <span class="sub-tag">Real-Time Status</span>
+        </div>
+        <div class="ward-list">
+          <div class="ward-item">
+            <div class="ward-info">
+              <span>General Medicine Ward</span>
+              <strong>145 / 160 Beds</strong>
+            </div>
+            <div class="progress-track"><div class="progress-fill teal" style="width: 90%;"></div></div>
+          </div>
+
+          <div class="ward-item">
+            <div class="ward-info">
+              <span>Surgical & Post-Op Ward</span>
+              <strong>92 / 120 Beds</strong>
+            </div>
+            <div class="progress-track"><div class="progress-fill blue" style="width: 76%;"></div></div>
+          </div>
+
+          <div class="ward-item">
+            <div class="ward-info">
+              <span>Maternity & Pediatric Wing</span>
+              <strong>78 / 100 Beds</strong>
+            </div>
+            <div class="progress-track"><div class="progress-fill teal" style="width: 78%;"></div></div>
+          </div>
+
+          <div class="ward-item">
+            <div class="ward-info">
+              <span>Cardiac Care Unit (CCU)</span>
+              <strong>34 / 40 Beds</strong>
+            </div>
+            <div class="progress-track"><div class="progress-fill amber" style="width: 85%;"></div></div>
+          </div>
+
+          <div class="ward-item">
+            <div class="ward-info">
+              <span>Private Deluxe Rooms</span>
+              <strong>63 / 80 Rooms</strong>
+            </div>
+            <div class="progress-track"><div class="progress-fill blue" style="width: 79%;"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Weekly OPD vs IPD Admissions Bar Chart (Pure CSS) -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Weekly Patient Admissions</h3>
+          <div class="chart-legend">
+            <span><i class="dot teal"></i> OPD</span>
+            <span><i class="dot blue"></i> IPD</span>
+          </div>
+        </div>
+        <div class="bar-chart">
+          <div class="bar-group">
+            <div class="bars">
+              <div class="bar teal" style="height: 65%;"></div>
+              <div class="bar blue" style="height: 40%;"></div>
+            </div>
+            <span>Mon</span>
+          </div>
+          <div class="bar-group">
+            <div class="bars">
+              <div class="bar teal" style="height: 80%;"></div>
+              <div class="bar blue" style="height: 50%;"></div>
+            </div>
+            <span>Tue</span>
+          </div>
+          <div class="bar-group">
+            <div class="bars">
+              <div class="bar teal" style="height: 70%;"></div>
+              <div class="bar blue" style="height: 45%;"></div>
+            </div>
+            <span>Wed</span>
+          </div>
+          <div class="bar-group">
+            <div class="bars">
+              <div class="bar teal" style="height: 92%;"></div>
+              <div class="bar blue" style="height: 60%;"></div>
+            </div>
+            <span>Thu</span>
+          </div>
+          <div class="bar-group">
+            <div class="bars">
+              <div class="bar teal" style="height: 85%;"></div>
+              <div class="bar blue" style="height: 55%;"></div>
+            </div>
+            <span>Fri</span>
+          </div>
+          <div class="bar-group">
+            <div class="bars">
+              <div class="bar teal" style="height: 60%;"></div>
+              <div class="bar blue" style="height: 35%;"></div>
+            </div>
+            <span>Sat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Operational Section -->
+    <section class="operations-grid">
+      <!-- Live Patient Triage / Queue Table -->
+      <div class="panel table-panel">
+        <div class="panel-header">
+          <h3>Live Outpatient & Triage Queue</h3>
+          <a href="#" class="view-link">Full Register &rarr;</a>
+        </div>
+        <table class="clinical-table">
+          <thead>
+            <tr>
+              <th>Token / ID</th>
+              <th>Patient Name</th>
+              <th>Department</th>
+              <th>Assigned Doctor</th>
+              <th>Priority</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>#OP-1042</strong></td>
+              <td>Raghavendra S (54M)</td>
+              <td>Cardiology</td>
+              <td>Dr. Aravind Swaminathan</td>
+              <td><span class="tag urgent">Urgent</span></td>
+              <td><span class="status in-consult">In Consultation</span></td>
+            </tr>
+            <tr>
+              <td><strong>#OP-1043</strong></td>
+              <td>Meenakshi K (32F)</td>
+              <td>Neurology</td>
+              <td>Dr. Kavitha Sundaram</td>
+              <td><span class="tag normal">Routine</span></td>
+              <td><span class="status waiting">Waiting (10m)</span></td>
+            </tr>
+            <tr>
+              <td><strong>#OP-1044</strong></td>
+              <td>Prakash Raj (46M)</td>
+              <td>Orthopedics</td>
+              <td>Dr. Karthikeyan V</td>
+              <td><span class="tag normal">Routine</span></td>
+              <td><span class="status waiting">Vitals Checked</span></td>
+            </tr>
+            <tr>
+              <td><strong>#OP-1045</strong></td>
+              <td>Lakshmi Narayanan (68M)</td>
+              <td>Pulmonology</td>
+              <td>Dr. Deepa Menon</td>
+              <td><span class="tag critical">Critical</span></td>
+              <td><span class="status admitted">Shifted to ICU</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- On-Duty Specialists Panel -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>On-Duty Specialists</h3>
+          <span class="sub-tag">Shift A</span>
+        </div>
+        <ul class="doctor-list">
+          <li>
+            <div class="doc-avatar">AS</div>
+            <div class="doc-meta">
+              <h4>Dr. Aravind Swaminathan</h4>
+              <p>Chief Cardiologist &bull; Cabin 201</p>
+            </div>
+            <span class="dot-status online">Available</span>
+          </li>
+          <li>
+            <div class="doc-avatar">KS</div>
+            <div class="doc-meta">
+              <h4>Dr. Kavitha Sundaram</h4>
+              <p>Senior Neurologist &bull; Cabin 104</p>
+            </div>
+            <span class="dot-status online">Available</span>
+          </li>
+          <li>
+            <div class="doc-avatar">KV</div>
+            <div class="doc-meta">
+              <h4>Dr. Karthikeyan V</h4>
+              <p>Orthopedic Surgeon &bull; OT-02</p>
+            </div>
+            <span class="dot-status busy">In Surgery</span>
+          </li>
+          <li>
+            <div class="doc-avatar">DC</div>
+            <div class="doc-meta">
+              <h4>Dr. Durga C </h4>
+              <p>Optholmology & ICU &bull; Ward 3</p>
+            </div>
+            <span class="dot-status online">On Rounds</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+      
+    
+</body>
+</html>

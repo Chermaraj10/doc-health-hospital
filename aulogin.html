@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doc Health | Authority Portal Login</title>
+  <link rel="icon" type="image/x-icon" href="./img/logoprgt.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+
+  <!-- Top Header Strip -->
+  <header class="top">
+    <div class="lft">
+      <div class="lftimg">
+        <img src="./img/logoprgt.png" alt="logo">
+        <div class="nme">
+          <h3>Doc Health <br><span>Hospital</span></h3>
+        </div>
+      </div>
+      <div class="lfttxt">
+        <i class="fa-solid fa-stethoscope big"></i>
+        <div>
+          <small>A WORLD-CLASS<br>HEALTH INSTITUTION</small>
+        </div>
+        <i class="fa-solid fa-stethoscope big"></i>
+      </div>
+    </div>
+
+    <div class="ryts">
+      <div class="line">
+        "Authorized personnel access for hospital operations &amp; patient care."
+      </div>
+      <div class="ryt">
+        <a href="./index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Website</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Login Wrapper -->
+  <main class="login-wrapper">
+    <div class="login-card">
+
+      <!-- Left Branding Panel -->
+      <section class="login-brand">
+        <span class="portal-badge"><i class="fa-solid fa-shield-halved"></i> RESTRICTED ACCESS</span>
+        <h1>Authority &amp; Staff Portal</h1>
+        <p>Sign in with your official Doc Health credentials to manage dashboards, appointments, billing, pharmacy, and patient records.</p>
+
+        <ul class="brand-features">
+          <li><i class="fa-solid fa-circle-check"></i> Admin &amp; Hospital Management</li>
+          <li><i class="fa-solid fa-circle-check"></i> Doctors, Surgeons &amp; Nursing Staff</li>
+          <li><i class="fa-solid fa-circle-check"></i> Billing, Insurance &amp; Pharmacy Desk</li>
+        </ul>
+
+        <div class="help-box">
+          <small>IT &amp; Access Support</small>
+          <strong><i class="fa-solid fa-phone"></i> +91 44 2815 4490 (Ext. 102)</strong>
+        </div>
+      </section>
+
+      <!-- Right Login Form Panel -->
+      <section class="login-form-panel">
+        <div class="form-header">
+          <h2>Welcome Back</h2>
+          <p>Enter your authority ID and password to continue.</p>
+        </div>
+
+        <form action="./dashboard.html" class="login-form">
+
+          <!-- Role Selection -->
+          <div class="form-group">
+            <label for="role">Select Authority Role</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-user-shield"></i>
+              <select id="role" name="role" required>
+                <option value="admin">Hospital Administrator</option>
+                <option value="doctor">Doctor / Consultant</option>
+                <option value="billing">Billing &amp; Insurance Officer</option>
+                <option value="pharmacy">Chief Pharmacist</option>
+                <option value="reception">Front Desk / Reception</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Staff ID / Email -->
+          <div class="form-group">
+            <label for="staff-id">Authority ID or Official Email</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-id-badge"></i>
+              <input type="text" id="staff-id" name="staff-id" placeholder="e.g. DOC-ADM-1024 or admin@dochealth.in" required>
+            </div>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+          </div>
+
+          <!-- Options Row -->
+          <div class="form-options">
+            <label class="remember">
+              <input type="checkbox" name="remember">
+              <span>Remember this device</span>
+            </label>
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn-login">
+            Sign In to Portal <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </form>
+
+        <p class="security-note">
+          <i class="fa-solid fa-lock"></i> This system is for authorized Doc Health Hospital staff only. All access attempts are logged.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+</body>
+</html>

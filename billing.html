@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
+    <link rel="stylesheet" href="./billing.css">
+</head>
+<body>
+
+  <!--header-->
+    <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>&ensp;Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section>
+        <div class="whole">
+<aside class="sidebar">
+    <ul class="menu-list">
+      <li>
+        <a href="./index.html"><i class="fa-solid fa-house"></i> <span>Customer Page</span></a>
+      </li>
+     
+      <li >
+        <a href="./dashboard.html"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+      </li>
+      <li>
+        <a href="./appoint.html "><i class="fa-regular fa-calendar-days"></i> <span>Appointments</span></a>
+      </li>
+      <li>
+        <a href="./patientprofile.html"><i class="fa-solid fa-user-group"></i> <span>Patients</span></a>
+      </li>
+      <li>
+        <a href="./doctor.html"><i class="fa-solid fa-user-doctor"></i> <span>Doctors & Staff</span></a>
+      </li>
+      <li>
+        <a href="./departments.html"><i class="fa-solid fa-cubes"></i> <span>Departments</span></a>
+      </li>
+      <li>
+        <a href="./service.html"><i class="fa-solid fa-hand-holding-medical"></i> <span>Services & Packages</span></a>
+      </li>
+      <li  class="active">
+        <a href="./billing.html"><i class="fa-regular fa-credit-card"></i> <span>Billing & Insurance</span></a>
+      </li>
+      <li>
+        <a href="./pharmacy.html"> <i class="fa-solid fa-capsules"></i> <span>Inventory & Pharmacy</span></a>
+      </li>
+      <li>
+        <a href="./report.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a>
+      </li>
+      <li>
+        <a href="./settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+      </li>
+    </ul>
+
+  </aside>
+
+
+   <main class="dashboard-main">
+
+    <section class="cards">
+      <div class="card">
+        <span class="icon">🪙</span>
+        <p class="label">Total Revenue</p>
+        <h2>₹ 8,42,76,000</h2>
+        <p class="green">↑ +12.6% this month</p>
+      </div>
+      <div class="card">
+        <span class="icon">📄</span>
+        <p class="label">Total Invoices</p>
+        <h2>12,846</h2>
+        <p class="green">↑ +8.2%</p>
+      </div>
+      <div class="card">
+        <span class="icon">💳</span>
+        <p class="label">Payments Received</p>
+        <h2>₹ 7,96,24,500</h2>
+        <p class="green">↑ +14.3%</p>
+      </div>
+      <div class="card">
+        <span class="icon">🕒</span>
+        <p class="label">Pending Amount</p>
+        <h2>₹ 46,51,500</h2>
+        <p class="red">↓ -6.8%</p>
+      </div>
+    </section>
+
+    <!-- Middle Row: Revenue Chart & Payment Status -->
+    <section class="row">
+      <div class="box large">
+        <div class="box-top">
+          <h3>Revenue Overview</h3>
+          <select>
+            <option>Last 6 Months</option>
+          </select>
+        </div>
+        <p class="big-number">₹ 8.42 Cr <span class="green">↑ +12.6%</span></p>
+        <div class="chart-area">
+          <svg viewBox="0 0 400 130">
+            <path d="M 10 110 Q 80 85, 140 80 T 260 50 T 390 15 L 390 120 L 10 120 Z" fill="#ebd3a7"/>
+            <path d="M 10 110 Q 80 85, 140 80 T 260 50 T 390 15" fill="none" stroke="#5a1422" stroke-width="2.5"/>
+          </svg>
+          <div class="months">
+            <span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="box small">
+        <div class="box-top">
+          <h3>Payment Status</h3>
+        </div>
+        <div class="status-wrap">
+          <div class="circle">
+            <div class="circle-inner">
+              <strong>92%</strong>
+              <span>Paid</span>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="dot green-dot"></span> Paid <b>92.0%</b></li>
+            <li><span class="dot gold-dot"></span> Pending <b>5.4%</b></li>
+            <li><span class="dot red-dot"></span> Overdue <b>2.6%</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Table & Insurance Summary -->
+    <section class="row">
+      <div class="box large">
+        <div class="box-top">
+          <h3>Recent Invoices</h3>
+          <a href="#" class="link">View All Invoices →</a>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Invoice No.</th>
+              <th>Patient</th>
+              <th>Department</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>INV-78456</td>
+              <td>Mr. Ramesh K</td>
+              <td>Cardiology</td>
+              <td>₹ 1,36,500</td>
+              <td><span class="tag tag-green">Paid</span></td>
+              <td>👁</td>
+            </tr>
+            <tr>
+              <td>INV-78455</td>
+              <td>Ms. Divya S</td>
+              <td>Orthopedics</td>
+              <td>₹ 85,000</td>
+              <td><span class="tag tag-yellow">Pending</span></td>
+              <td>👁</td>
+            </tr>
+            <tr>
+              <td>INV-78454</td>
+              <td>Mr. Arjun V</td>
+              <td>Gastroenterology</td>
+              <td>₹ 42,750</td>
+              <td><span class="tag tag-green">Paid</span></td>
+              <td>👁</td>
+            </tr>
+            <tr class="active-row">
+              <td>INV-78453</td>
+              <td>Mrs. Lakshmi P</td>
+              <td>Oncology</td>
+              <td>₹ 2,18,000</td>
+              <td><span class="tag tag-purple">Partially Paid</span></td>
+              <td>👁</td>
+            </tr>
+            <tr>
+              <td>INV-78452</td>
+              <td>Mr. Nagaraj M</td>
+              <td>Neurology</td>
+              <td>₹ 1,08,500</td>
+              <td><span class="tag tag-green">Paid</span></td>
+              <td>👁</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box small">
+        <div class="box-top">
+          <h3>Insurance Summary</h3>
+          <select><option>This Month</option></select>
+        </div>
+        <ul class="summary-list">
+          <li><span>🛡 Total Claims</span> <b>3,428</b></li>
+          <li><span>✅ Approved</span> <b>3,102 (90.5%)</b></li>
+          <li><span>🕒 In Review</span> <b>214 (6.2%)</b></li>
+          <li><span>❌ Rejected</span> <b>112 (3.3%)</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Bottom Row: Payment Methods & Department Revenue -->
+    <section class="row equal">
+      <div class="box">
+        <div class="box-top">
+          <h3>Payment Methods</h3>
+          <select><option>This Month</option></select>
+        </div>
+        <div class="bars">
+          <div class="bar-item">
+            <span>UPI / QR</span>
+            <div class="bar"><div class="fill" style="width: 42%;"></div></div>
+            <b>42%</b>
+          </div>
+          <div class="bar-item">
+            <span>Credit / Debit Card</span>
+            <div class="bar"><div class="fill" style="width: 28%;"></div></div>
+            <b>28%</b>
+          </div>
+          <div class="bar-item">
+            <span>Net Banking</span>
+            <div class="bar"><div class="fill" style="width: 18%;"></div></div>
+            <b>18%</b>
+          </div>
+          <div class="bar-item">
+            <span>Insurance (TPA)</span>
+            <div class="bar"><div class="fill" style="width: 9%;"></div></div>
+            <b>9%</b>
+          </div>
+          <div class="bar-item">
+            <span>Cash</span>
+            <div class="bar"><div class="fill" style="width: 3%;"></div></div>
+            <b>3%</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-top">
+          <h3>Revenue by Department</h3>
+        </div>
+        <div class="status-wrap">
+          <div class="circle dept-circle">
+            <div class="circle-inner">
+              <strong>₹ 8.42 Cr</strong>
+              <span>Total</span>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="dot" style="background:#5a1422"></span> Cardiology <b>24%</b></li>
+            <li><span class="dot" style="background:#8a2334"></span> Oncology <b>18%</b></li>
+            <li><span class="dot" style="background:#d9a043"></span> Orthopedics <b>14%</b></li>
+            <li><span class="dot" style="background:#b57c24"></span> Neurology <b>12%</b></li>
+            <li><span class="dot" style="background:#e8c574"></span> Gastroenterology <b>10%</b></li>
+            <li><span class="dot" style="background:#7a6a5e"></span> Others <b>22%</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+    </main>
+    </div>
+    </section>
+    </body>
+    </html>

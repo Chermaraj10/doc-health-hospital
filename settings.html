@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
+    <link rel="stylesheet" href="./settings.css">
+</head>
+<body>
+
+  <!--header-->
+    <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>&ensp;Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section>
+        <div class="whole">
+<aside class="sidebar">
+    <ul class="menu-list">
+      <li>
+        <a href="./index.html"><i class="fa-solid fa-house"></i> <span>Customer Page</span></a>
+      </li>
+     
+      <li >
+        <a href="./dashboard.html"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+      </li>
+      <li>
+        <a href="./appoint.html "><i class="fa-regular fa-calendar-days"></i> <span>Appointments</span></a>
+      </li>
+      <li>
+        <a href="./patientprofile.html"><i class="fa-solid fa-user-group"></i> <span>Patients</span></a>
+      </li>
+      <li>
+        <a href="./doctor.html"><i class="fa-solid fa-user-doctor"></i> <span>Doctors & Staff</span></a>
+      </li>
+      <li>
+        <a href="./departments.html"><i class="fa-solid fa-cubes"></i> <span>Departments</span></a>
+      </li>
+      <li >
+        <a href="./service.html"><i class="fa-solid fa-hand-holding-medical"></i> <span>Services & Packages</span></a>
+      </li>
+      <li>
+        <a href="./billing.html"><i class="fa-regular fa-credit-card"></i> <span>Billing & Insurance</span></a>
+      </li>
+      <li>
+        <a href="./pharmacy.html"><i class="fa-solid fa-capsules"></i> <span>Inventory & Pharmacy</span></a>
+      </li>
+      <li>
+        <a href="./report.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a>
+      </li>
+      <li class="active">
+        <a href="./settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+      </li>
+    </ul>
+
+  </aside>
+
+
+   <main class="dashboard-main">
+
+    <div class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="title-group">
+        <h1>System Settings</h1>
+        <p class="subtitle">Configure hospital profile, billing rules, pharmacy alerts, and user access permissions.</p>
+      </div>
+      <div class="buttons">
+        <button class="btn-white">Reset Defaults</button>
+        <button class="btn-gold">Save Changes</button>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+  
+
+    <!-- Animated Quick Settings Category Cards -->
+    <section class="cards">
+      <div class="card active-card delay-1">
+        <span class="icon">🏥</span>
+        <h3>Hospital Profile</h3>
+        <p>Branch details, GSTIN, logo &amp; receipt header</p>
+      </div>
+
+      <div class="card delay-2">
+        <span class="icon">💳</span>
+        <h3>Billing &amp; Tax</h3>
+        <p>Invoice prefixes, GST slabs &amp; payment gateways</p>
+      </div>
+
+      <div class="card delay-3">
+        <span class="icon">💊</span>
+        <h3>Pharmacy Rules</h3>
+        <p>Low-stock thresholds &amp; expiry alert windows</p>
+      </div>
+
+      <div class="card delay-4">
+        <span class="icon">🔐</span>
+        <h3>Security &amp; Roles</h3>
+        <p>Staff permissions, 2FA &amp; audit logs</p>
+      </div>
+    </section>
+
+    <!-- Main Settings Forms -->
+    <section class="row">
+
+      <!-- Left Column: Hospital & Billing Form -->
+      <div class="col">
+        <div class="box animate-box">
+          <div class="box-top">
+            <h3>Hospital &amp; Receipt Details</h3>
+            <span class="badge">Verified Branch</span>
+          </div>
+
+          <div class="profile-upload">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%235a1422'/><path d='M28 16 H36 V28 H48 V36 H36 V48 H28 V36 H16 V28 H28 Z' fill='%23d9a043'/></svg>" alt="Hospital Logo">
+            <div>
+              <h4>Doc Health Multispeciality Hospital</h4>
+              <p>Upload official hospital emblem for printed bills &amp; prescriptions.</p>
+              <button class="btn-small">Change Logo</button>
+            </div>
+          </div>
+
+          <form class="form-grid">
+            <div class="form-group">
+              <label>Hospital Name</label>
+              <input type="text" value="Doc health Multispeciality Hospital">
+            </div>
+
+            <div class="form-group">
+              <label>Registration / GSTIN</label>
+              <input type="text" value="33AABCL9042K1Z5">
+            </div>
+
+            <div class="form-group">
+              <label>Contact Email</label>
+              <input type="email" value="billing@Dochealthhospital.in">
+            </div>
+
+            <div class="form-group">
+              <label>Support Phone</label>
+              <input type="text" value="+91 44 2815 4490">
+            </div>
+
+            <div class="form-group full">
+              <label>Hospital Address</label>
+              <input type="text" value="No. 42, Anna Salai, Teynampet, Chennai, Tamil Nadu 600018">
+            </div>
+          </form>
+        </div>
+
+        <div class="box animate-box">
+          <div class="box-top">
+            <h3>Invoice &amp; Pharmacy Defaults</h3>
+          </div>
+
+          <form class="form-grid">
+            <div class="form-group">
+              <label>Invoice Number Prefix</label>
+              <input type="text" value="INV-78">
+            </div>
+
+            <div class="form-group">
+              <label>Currency Format</label>
+              <select>
+                <option>INR (₹) – Indian Rupee</option>
+                <option>USD ($) – US Dollar</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Default Payment Due Days</label>
+              <input type="number" value="7">
+            </div>
+
+            <div class="form-group">
+              <label>Expiry Alert Warning (Days Before)</label>
+              <input type="number" value="45">
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right Column: Toggle Switches & Security -->
+      <div class="col">
+        <div class="box animate-box">
+          <div class="box-top">
+            <h3>Notifications &amp; Automation</h3>
+          </div>
+
+          <div class="toggle-list">
+            <div class="toggle-item">
+              <div>
+                <strong>Auto-Send Patient Receipts</strong>
+                <p>Send PDF invoice via WhatsApp &amp; Email upon payment</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="toggle-item">
+              <div>
+                <strong>Low Stock Pharmacy Alerts</strong>
+                <p>Notify purchase manager when items drop below reorder level</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="toggle-item">
+              <div>
+                <strong>Insurance TPA Auto-Sync</strong>
+                <p>Automatically update claim approval status every 2 hours</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="toggle-item">
+              <div>
+                <strong>Two-Factor Authentication (2FA)</strong>
+                <p>Require OTP for refunds and high-value invoice edits</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="box animate-box">
+          <div class="box-top">
+            <h3>Active Staff Roles</h3>
+          </div>
+          <ul class="role-list">
+            <li>
+              <div>
+                <strong>Dr. Meenakshi S</strong>
+                <span>Chief Pharmacist</span>
+              </div>
+              <span class="tag tag-green">Admin</span>
+            </li>
+            <li>
+              <div>
+                <strong>Karthikeyan R</strong>
+                <span>Senior Billing Officer</span>
+              </div>
+              <span class="tag tag-yellow">Billing</span>
+            </li>
+            <li>
+              <div>
+                <strong>Divya Bharathi</strong>
+                <span>Insurance Coordinator</span>
+              </div>
+              <span class="tag tag-purple">Claims</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+
+
+
+    </main>
+    </div>
+    </section>
+    </body>
+    </html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./pharmacy.css">
+</head>
+<body>
+
+  <!--header-->
+    <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section>
+        <div class="whole">
+<aside class="sidebar">
+    <ul class="menu-list">
+      <li>
+        <a href="./index.html"><i class="fa-solid fa-house"></i> <span>Customer Page</span></a>
+      </li>
+     
+      <li >
+        <a href="./dashboard.html"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+      </li>
+      <li >
+        <a href="./appoint.html"><i class="fa-regular fa-calendar-days"></i> <span>Appointments</span></a>
+      </li>
+      <li>
+        <a href="./patientprofile.html"><i class="fa-solid fa-user-group"></i> <span>Patients</span></a>
+      </li>
+      <li>
+        <a href="./doctor.html"><i class="fa-solid fa-user-doctor"></i> <span>Doctors & Staff</span></a>
+      </li>
+      <li>
+        <a href="./departments.html"><i class="fa-solid fa-cubes"></i> <span>Departments</span></a>
+      </li>
+      <li>
+        <a href="./service.html"><i class="fa-solid fa-hand-holding-medical"></i> <span>Services & Packages</span></a>
+      </li>
+      <li>
+        <a href="./billing.html"><i class="fa-regular fa-credit-card"></i> <span>Billing & Insurance</span></a>
+      </li>
+      <li class="active">
+        <a href="./pharmacy.html"><i class="fa-solid fa-capsules"></i> <span>Inventory & Pharmacy</span></a>
+      </li>
+      <li>
+        <a href="./report.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a>
+      </li>
+      <li>
+        <a href="./settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+      </li>
+    </ul>
+
+  </aside>
+
+
+   <main class="dashboard-main">
+
+    <section>
+<div class="banner-content">
+        <h1>Pharmacy Management</h1>
+        <p>Complete pharmacy operations, medication dispensing, stock control, and prescription management.</p>
+        <br>
+        <div class="buttons">
+          <button class="btn-red">℞ New Prescription</button>
+          <button class="btn-white">🛒 Dispense Medicine</button>
+          <button class="btn-white">+ Add Medicine</button>
+        </div>
+      </div>
+      <div class="banner-image">
+
+      </div>
+
+    </section>
+    <br>
+
+
+    <section class="cards">
+      <div class="card">
+        <span class="icon">📋</span>
+        <div class="card-info">
+          <p class="label">Total Medicines</p>
+          <h2>4,892</h2>
+          <p class="green">↗ +6.4%</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="icon">🛍️</span>
+        <div class="card-info">
+          <p class="label">In Stock</p>
+          <h2>4,210</h2>
+          <p class="green">90.8%</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="icon">💼</span>
+        <div class="card-info">
+          <p class="label">Low Stock</p>
+          <h2>162</h2>
+          <p class="orange">⚠ Needs Reorder</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="icon">📦</span>
+        <div class="card-info">
+          <p class="label">Out of Stock</p>
+          <h2>24</h2>
+          <p class="red">● Immediate</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="icon">🧾</span>
+        <div class="card-info">
+          <p class="label">Today's Dispensed</p>
+          <h2>386</h2>
+          <p class="green">↗ +12.9%</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Middle Row: Prescription Queue & Stock Overview + Quick Actions -->
+    <section class="row">
+      <!-- Left Column -->
+      <div class="col">
+        <div class="box">
+          <div class="box-top">
+            <h3>📋 Prescription Queue</h3>
+          </div>
+
+          <div class="tabs">
+            <button class="tab active">Pending (12)</button>
+            <button class="tab">In Progress (8)</button>
+            <button class="tab">Completed (124)</button>
+          </div>
+
+          <div class="queue-list">
+            <div class="queue-item">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><circle cx='18' cy='18' r='18' fill='%23d9c3a3'/><circle cx='18' cy='13' r='6' fill='%235a1422'/><path d='M7 33 C7 24, 29 24, 29 33' fill='%235a1422'/></svg>" alt="John Mathew">
+              <div class="patient-id">
+                <strong>PRX-10457</strong>
+                <span>Cardiology</span>
+              </div>
+              <div class="patient-name">
+                <strong>John Mathew</strong>
+                <span>10 mins ago</span>
+              </div>
+              <button class="btn-small">Process</button>
+            </div>
+
+            <div class="queue-item">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><circle cx='18' cy='18' r='18' fill='%23e8d5b7'/><circle cx='18' cy='13' r='6' fill='%238a2334'/><path d='M7 33 C7 24, 29 24, 29 33' fill='%238a2334'/></svg>" alt="Anitha R">
+              <div class="patient-id">
+                <strong>PRX-10458</strong>
+                <span>General Medicine</span>
+              </div>
+              <div class="patient-name">
+                <strong>Anitha R</strong>
+                <span>General Medicine</span>
+              </div>
+              <button class="btn-small">Process</button>
+            </div>
+
+            <div class="queue-item">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><circle cx='18' cy='18' r='18' fill='%23d9c3a3'/><circle cx='18' cy='13' r='6' fill='%235a1422'/><path d='M7 33 C7 24, 29 24, 29 33' fill='%235a1422'/></svg>" alt="Kumar S">
+              <div class="patient-id">
+                <strong>PRX-10459</strong>
+                <span>Orthopedics</span>
+              </div>
+              <div class="patient-name">
+                <strong>Kumar S</strong>
+                <span>Orthopedics</span>
+              </div>
+              <button class="btn-small">Process</button>
+            </div>
+
+            <div class="queue-item">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><circle cx='18' cy='18' r='18' fill='%23e8d5b7'/><circle cx='18' cy='13' r='6' fill='%238a2334'/><path d='M7 33 C7 24, 29 24, 29 33' fill='%238a2334'/></svg>" alt="Priya D">
+              <div class="patient-id">
+                <strong>PRX-10460</strong>
+                <span>Gynecology</span>
+              </div>
+              <div class="patient-name">
+                <strong>Priya D</strong>
+                <span>Gynecology</span>
+              </div>
+              <button class="btn-small">Process</button>
+            </div>
+          </div>
+
+          <div class="box-bottom">
+            <a href="#" class="link">View All Prescriptions →</a>
+          </div>
+        </div>
+
+        <!-- 4 Mini Icon Boxes -->
+        <div class="mini-cards">
+          <div class="mini-card"><span>🩺</span><div class="line"></div></div>
+          <div class="mini-card"><span>🛡️</span><div class="line"></div></div>
+          <div class="mini-card"><span>📱</span><div class="line"></div></div>
+          <div class="mini-card"><span>📚</span><div class="line"></div></div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col">
+        <div class="box">
+          <div class="box-top">
+            <h3>📅 Medicine Stock Overview</h3>
+          </div>
+          <div class="donut-wrap">
+            <div class="circle">
+              <div class="circle-inner">
+                <strong>4,892</strong>
+                <span>Total Items</span>
+              </div>
+            </div>
+            <ul class="list">
+              <li><span class="dot green-dot"></span> In Stock <b>4,210</b> <small>90.8%</small></li>
+              <li><span class="dot gold-dot"></span> Low Stock <b>162</b> <small>3.3%</small></li>
+              <li><span class="dot red-dot"></span> Out of Stock <b>24</b> <small>0.5%</small></li>
+              <li><span class="dot brown-dot"></span> Expired (Near) <b>56</b> <small>1.1%</small></li>
+              <li><span class="dot grey-dot"></span> On Order <b>198</b> <small>4.0%</small></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="box-top">
+            <h3>⚡ Quick Actions</h3>
+          </div>
+          <div class="action-grid">
+            <button class="action-btn"><span>➕</span> Add Medicine</button>
+            <button class="action-btn"><span>⚖️</span> Stock Adjustment</button>
+            <button class="action-btn"><span>⏳</span> Expiry Management</button>
+            <button class="action-btn"><span>🏷️</span> Purchase Order</button>
+            <button class="action-btn wide"><span>🚚</span> Supplier List</button>
+            <button class="action-btn wide"><span>🗑️</span> Disposal / Returns</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alerts Row: Low Stock Alerts & Expiring Soon -->
+    <section class="row equal">
+      <div class="box">
+        <div class="box-top">
+          <h3>💼 Low Stock Alerts (162)</h3>
+          <a href="#" class="link">View All →</a>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Medicine</th>
+              <th>Current Stock</th>
+              <th>Reorder Level</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Atorvastatin 10mg</td>
+              <td class="red">18</td>
+              <td>50</td>
+              <td><span class="tag tag-yellow">Low Stock</span></td>
+              <td><button class="btn-tiny">Reorder</button></td>
+            </tr>
+            <tr>
+              <td>Amoxicillin 500mg</td>
+              <td class="red">24</td>
+              <td>100</td>
+              <td><span class="tag tag-yellow">Low Stock</span></td>
+              <td><button class="btn-tiny">Reorder</button></td>
+            </tr>
+            <tr>
+              <td>Metformin 500mg</td>
+              <td class="red">30</td>
+              <td>120</td>
+              <td><span class="tag tag-yellow">Low Stock</span></td>
+              <td><button class="btn-tiny">Reorder</button></td>
+            </tr>
+            <tr>
+              <td>Omeprazole 20mg</td>
+              <td class="red">16</td>
+              <td>80</td>
+              <td><span class="tag tag-yellow">Low Stock</span></td>
+              <td><button class="btn-tiny">Reorder</button></td>
+            </tr>
+            <tr>
+              <td>Paracetamol 650mg</td>
+              <td class="red">40</td>
+              <td>200</td>
+              <td><span class="tag tag-yellow">Low Stock</span></td>
+              <td><button class="btn-tiny">Reorder</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box">
+        <div class="box-top">
+          <h3>⚙️ Expiring Soon (56)</h3>
+          <a href="#" class="link">View All →</a>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Medicine</th>
+              <th>Expiry Date</th>
+              <th>Qty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cefixime 200mg</td>
+              <td>15 Jan 2027</td>
+              <td><b>40</b></td>
+            </tr>
+            <tr>
+              <td>Pantoprazole 40mg</td>
+              <td>18 Jan 2027</td>
+              <td><b>28</b></td>
+            </tr>
+            <tr>
+              <td>Azithromycin 500mg</td>
+              <td>20 Jan 2027</td>
+              <td><b>16</b></td>
+            </tr>
+            <tr>
+              <td>Ranitidine 150mg</td>
+              <td>22 Jan 2027</td>
+              <td><b>35</b></td>
+            </tr>
+            <tr>
+              <td>Levocetirizine 5mg</td>
+              <td>25 Jan 2027</td>
+              <td><b>60</b></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+
+      <div class="box">
+        <div class="box-top">
+          <h3>📈 Top Dispensed Medicines</h3>
+        </div>
+        <div class="bars">
+          <div class="bar-item">
+            <span>Paracetamol 650mg</span>
+            <div class="bar"><div class="fill" style="width: 88%;"></div></div>
+            <b>452</b>
+          </div>
+          <div class="bar-item">
+            <span>Amoxicillin 500mg</span>
+            <div class="bar"><div class="fill" style="width: 78%;"></div></div>
+            <b>398</b>
+          </div>
+          <div class="bar-item">
+            <span>Metformin 500mg</span>
+            <div class="bar"><div class="fill" style="width: 68%;"></div></div>
+            <b>352</b>
+          </div>
+          <div class="bar-item">
+            <span>Atorvastatin 10mg</span>
+            <div class="bar"><div class="fill" style="width: 58%;"></div></div>
+            <b>296</b>
+          </div>
+          <div class="bar-item">
+            <span>Omeprazole 20mg</span>
+            <div class="bar"><div class="fill" style="width: 53%;"></div></div>
+            <b>274</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+    </main>
+
+    </div>
+    </section>
+    </body>
+    </html>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doc Health Multispecialty Hospital | Home</title>
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./index.css">
+
+</head>
+<body>
+
+  <!-- Top Emergency & Contact Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="contact-info">
+        <span><i class="fa-solid fa-phone-volume"></i> 24/7 Emergency: <strong>1066 / +91 44 2815 9000</strong></span>
+        <span><i class="fa-solid fa-location-dot"></i> No. 42, Anna Salai, Teynampet, Chennai</span>
+      </div>
+      <div class="portal-link">
+        <a href="./aulogin.html"><i class="fa-solid fa-lock"></i> Staff &amp; Doctor Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <header class="navbar">
+    <div class="container navbar-content">
+      <a href="./index.html" class="brand">
+        <div class="brand-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <div class="brand-text">
+          <h2>Doc Health</h2>
+          <span>MULTISPECIALTY HOSPITAL</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#home" class="active">Home</a>
+        <a href="#departments">Departments</a>
+        <a href="#doctors">Specialists</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#reviews">Testimonials</a>
+      </nav>
+
+      <div class="nav-button">
+        <a href="./booking.html" class="btn-primary">Book Appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge"><i class="fa-solid fa-shield-heart"></i> NABH Accredited Healthcare Excellence</span>
+        <h1>Advanced Medical Care With Compassion &amp; Precision</h1>
+        <p>Combining experienced specialists, modern diagnostic technology, and 24/7 critical care support for you and your family under one roof.</p>
+
+        <div class="hero-buttons">
+          <a href="./booking.html" class="btn-gold btn-large">Schedule Consultation &rarr;</a>
+          <a href="#departments" class="btn-outline-light btn-large">Explore Departments</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-box">
+            <h3>150+</h3>
+            <p>Senior Specialists</p>
+          </div>
+          <div class="stat-box">
+            <h3>500+</h3>
+            <p>In-Patient Beds</p>
+          </div>
+          <div class="stat-box">
+            <h3>24/7</h3>
+            <p>Trauma &amp; ICU Care</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick OPD Booking Card -->
+      <div id="appointment" class="booking-card">
+        <h3><i class="fa-regular fa-calendar-check"></i> Instant OPD Booking</h3>
+        <p>Skip the queue. Reserve your consultation slot in seconds.</p>
+
+        <form action="./booking.html" class="booking-form">
+          <div class="form-group">
+            <label for="patient-name">Patient Name</label>
+            <input type="text" id="patient-name" placeholder="Enter full name" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Mobile Number</label>
+              <input type="tel" id="phone" placeholder="+91 98400 00000" required>
+            </div>
+            <div class="form-group">
+              <label for="department">Department</label>
+              <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Pulmonology &amp; ICU</option>
+                <option>Pediatrics &amp; NICU</option>
+                <option>Diagnostics &amp; Lab</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+              <label for="visit-type">Visit Type</label>
+              <select id="visit-type">
+                <option>In-Person Visit</option>
+                <option>Video Consultation</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">Continue to Slot Selection &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments Section -->
+  <section id="departments" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">CLINICAL DEPARTMENTS</span>
+        <h2>Centers of Medical Excellence</h2>
+        <p>Comprehensive diagnosis, evidence-based treatment, and specialized recovery programs across major medical disciplines.</p>
+      </div>
+
+      <div class="department-grid">
+        <div class="department-card">
+          <div class="icon-box"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3>Cardiology</h3>
+          <p>24/7 Cath Lab, interventional cardiology, ECG, echocardiography, and cardiac rehabilitation.</p>
+          <a href="./booking.html" class="card-link">Consult Specialist &rarr;</a>
+        </div>
+
+        <div class="department-card">
+          <div class="icon-box"><i class="fa-solid fa-brain"></i></div>
+          <h3>Neurology</h3>
+          <p>Advanced stroke unit, neuro-imaging, epilepsy management, and comprehensive spine care.</p>
+          <a href="./booking.html" class="card-link">Consult Specialist &rarr;</a>
+        </div>
+
+        <div class="department-card">
+          <div class="icon-box"><i class="fa-solid fa-bone"></i></div>
+          <h3>Orthopedics</h3>
+          <p>Minimally invasive joint replacement, arthroscopy, sports injury recovery, and trauma surgery.</p>
+          <a href="./booking.html" class="card-link">Consult Specialist &rarr;</a>
+        </div>
+
+        <div class="department-card">
+          <div class="icon-box"><i class="fa-solid fa-lungs"></i></div>
+          <h3>Pulmonology &amp; ICU</h3>
+          <p>Critical respiratory care, sleep medicine, bronchoscopy, and multi-parameter ventilator units.</p>
+          <a href="./booking.html" class="card-link">Consult Specialist &rarr;</a>
+        </div>
+
+        <div class="department-card">
+          <div class="icon-box"><i class="fa-solid fa-baby"></i></div>
+          <h3>Pediatrics &amp; NICU</h3>
+          <p>Level-III Neonatal ICU, pediatric vaccinations, growth monitoring, and child wellness care.</p>
+          <a href="./booking.html" class="card-link">Consult Specialist &rarr;</a>
+        </div>
+
+        <div class="department-card">
+          <div class="icon-box"><i class="fa-solid fa-microscope"></i></div>
+          <h3>Diagnostics &amp; Lab</h3>
+          <p>3-Tesla MRI, 128-Slice CT Scan, digital X-ray, and automated NABL-certified pathology lab.</p>
+          <a href="./booking.html" class="card-link">Book Lab Test &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities / Why Choose Us -->
+  <section id="facilities" class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">WHY CHOOSE DOC HEALTH</span>
+        <h2>World-Class Infrastructure &amp; Care</h2>
+        <p>Designed around patient comfort, safety, and rapid clinical response around the clock.</p>
+      </div>
+
+      <div class="facility-grid">
+        <div class="facility-card">
+          <i class="fa-solid fa-truck-medical"></i>
+          <h3>24/7 Emergency &amp; Trauma</h3>
+          <p>Rapid-response ambulance fleet with dedicated trauma bays and on-duty emergency physicians.</p>
+        </div>
+        <div class="facility-card">
+          <i class="fa-solid fa-bed-pulse"></i>
+          <h3>Modular OTs &amp; ICUs</h3>
+          <p>HEPA-filtered operation theaters and specialized Cardiac, Neuro, and Neonatal ICUs.</p>
+        </div>
+        <div class="facility-card">
+          <i class="fa-solid fa-pills"></i>
+          <h3>24-Hour Pharmacy</h3>
+          <p>In-house pharmacy stocked with genuine medicines and automated prescription tracking.</p>
+        </div>
+        <div class="facility-card">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          <h3>Cashless Insurance Desk</h3>
+          <p>Smooth claim processing and TPA coordination with major corporate and health insurers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Senior Consultants -->
+  <section id="doctors" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">OUR MEDICAL TEAM</span>
+        <h2>Meet Our Senior Consultants</h2>
+        <p>Experienced doctors dedicated to ethical, evidence-based, and patient-first treatment.</p>
+      </div>
+
+      <div class="doctor-grid">
+        <div class="doctor-card">
+          <div class="doctor-avatar">AS</div>
+          <h4>Dr. Aravind Swaminathan</h4>
+          <span class="specialty">Chief Interventional Cardiologist</span>
+          <p class="qualification">MD, DM (Cardiology) &bull; 18+ Yrs Exp</p>
+          <a href="./booking.html" class="btn-outline btn-small">Book Slot</a>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-avatar">KS</div>
+          <h4>Dr. Kavitha Sundaram</h4>
+          <span class="specialty">Senior Consultant Neurologist</span>
+          <p class="qualification">MD, DM (Neurology) &bull; 15+ Yrs Exp</p>
+          <a href="./booking.html" class="btn-outline btn-small">Book Slot</a>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-avatar">KV</div>
+          <h4>Dr. Karthikeyan V</h4>
+          <span class="specialty">Head of Orthopedics &amp; Trauma</span>
+          <p class="qualification">MS (Ortho), MCh &bull; 16+ Yrs Exp</p>
+          <a href="./booking.html" class="btn-outline btn-small">Book Slot</a>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-avatar">DC</div>
+          <h4>Dr. Durga C</h4>
+          <span class="specialty">Ophthalmology &amp; Critical Care</span>
+          <p class="qualification">MD, DNB (Ophthalmology) &bull; 12+ Yrs Exp</p>
+          <a href="./booking.html" class="btn-outline btn-small">Book Slot</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialist Photo Gallery -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">FEATURED DOCTORS</span>
+        <h2>Our Specialists</h2>
+        <p>Dedicated physicians across cardiology, dermatology, orthopedics, neurology, and psychiatry.</p>
+      </div>
+
+      <div class="specialist-gallery">
+        <div class="specialist-card">
+          <div class="specialist-photo">
+            <img src="./img/mani.png" alt="Dr. Manikandan">
+          </div>
+          <div class="specialist-info">
+            <h3>Dr. Manikandan</h3>
+            <p>Cardiology Specialist</p>
+          </div>
+        </div>
+
+        <div class="specialist-card">
+          <div class="specialist-photo">
+            <img src="./img/priya.png" alt="Dr. Priya Kumari">
+          </div>
+          <div class="specialist-info">
+            <h3>Dr. Priya Kumari</h3>
+            <p>Dermatology Specialist</p>
+          </div>
+        </div>
+
+        <div class="specialist-card">
+          <div class="specialist-photo">
+            <img src="./img/subbu.png" alt="Dr. Subramanian">
+          </div>
+          <div class="specialist-info">
+            <h3>Dr. Subramanian</h3>
+            <p>Orthopedics Specialist</p>
+          </div>
+        </div>
+
+        <div class="specialist-card">
+          <div class="specialist-photo">
+            <img src="./img/beena.png" alt="Dr. Beena Devi">
+          </div>
+          <div class="specialist-info">
+            <h3>Dr. Beena Devi</h3>
+            <p>Neurology Specialist</p>
+          </div>
+        </div>
+
+        <div class="specialist-card">
+          <div class="specialist-photo">
+            <img src="./img/deepa.png" alt="Dr. Dharshini R">
+          </div>
+          <div class="specialist-info">
+            <h3>Dr. Dharshini R</h3>
+            <p>Psychiatric Specialist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patient Testimonials -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">PATIENT STORIES</span>
+        <h2>Trusted by Thousands of Families</h2>
+        <p>What our patients say about their care and recovery experience at Doc Health.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The cardiology team handled my father's emergency with incredible speed and care. Everything from ICU updates to discharge was transparent and comforting."</p>
+          <strong>Ramesh Kumar</strong>
+          <span>Cardiology Patient</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Dr. Kavitha listened patiently to every concern and explained the treatment clearly. The online booking saved us so much waiting time."</p>
+          <strong>Meenakshi S</strong>
+          <span>Neurology Patient</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Clean rooms, polite nursing staff, and smooth cashless insurance approval. Easily one of the most reliable hospitals in Chennai."</p>
+          <strong>Arjun Patel</strong>
+          <span>Orthopedics Patient</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency CTA Banner -->
+  <section class="cta-banner">
+    <div class="container cta-content">
+      <div>
+        <h2>Need Urgent Medical Assistance?</h2>
+        <p>Our Emergency &amp; Trauma Care team is available 24 hours a day, 7 days a week.</p>
+      </div>
+      <div class="cta-buttons">
+        <a href="#" class="btn-gold btn-large"><i class="fa-solid fa-phone"></i> Call 1066 Now</a>
+        <a href="./booking.html" class="btn-outline-light btn-large">Book OPD Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Doc Health Hospital</h3>
+        <p>Delivering trusted, accessible, and ethical healthcare with modern clinical infrastructure in the heart of Chennai.</p>
+        <p class="footer-address"><i class="fa-solid fa-location-dot"></i> No. 42, Anna Salai, Teynampet, Chennai – 600018</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#doctors">Find a Doctor</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="./booking.html">Book Appointment</a></li>
+          <li><a href="./aulogin.html">Staff &amp; Doctor Portal</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Emergency &amp; OPD Hours</h4>
+        <ul>
+          <li>Emergency &amp; Trauma: 24 Hours / 7 Days</li>
+          <li>OPD Consultations: Mon – Sat (8:00 AM – 8:00 PM)</li>
+          <li>Pharmacy &amp; Diagnostics: 24/7 Open</li>
+          <li>Helpdesk: +91 44 2815 9000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Doc Health Multispecialty Hospital. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

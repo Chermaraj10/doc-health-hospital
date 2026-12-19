@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
+    <link rel="stylesheet" href="./booking.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Top Header -->
+
+    
+    <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>&ensp;Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header><br>
+
+    <div class="header">
+      <div class="header-left">
+        
+        <h1>Book an Appointment</h1>
+        <p class="subtitle">Select a specialty, choose your preferred consultant, and reserve an instant consultation slot.</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn-outline">📅 Today's OPD Roster</button>
+        <button class="btn-gold">⚡ Emergency / Walk-in</button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+   
+
+    <!-- Visual Step Progress Indicator -->
+    <div class="stepper">
+      <div class="step done">
+        <span class="step-num">✓</span>
+        <div>
+          <strong>Specialty &amp; Doctor</strong>
+          <small>Cardiology Selected</small>
+        </div>
+      </div>
+      <div class="step-line active"></div>
+      <div class="step active">
+        <span class="step-num">2</span>
+        <div>
+          <strong>Date &amp; Time Slot</strong>
+          <small>14 Dec • 10:30 AM</small>
+        </div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <div>
+          <strong>Patient Details</strong>
+          <small>Verify &amp; Confirm</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Two-Column Booking Grid -->
+    <div class="main-grid">
+
+      <!-- Left Column: Steps 1, 2, 3 -->
+      <div class="left-col">
+
+        <!-- Step 1: Department Filter & Doctor Cards -->
+        <section class="card fade-in">
+          <div class="card-head">
+            <div>
+              <span class="step-tag">STEP 01</span>
+              <h2>Select Department &amp; Consultant</h2>
+            </div>
+            <div class="search-wrap">
+              <input type="text" placeholder="Search doctor or specialty..." class="search-box">
+            </div>
+          </div>
+
+          <!-- Department Pills -->
+          <div class="dept-pills">
+            <button class="pill active">❤️ Cardiology (4)</button>
+            <button class="pill">🦴 Orthopedics (3)</button>
+            <button class="pill">🧠 Neurology (2)</button>
+            <button class="pill">🩺 General Medicine (6)</button>
+            <button class="pill">🎗️ Oncology (3)</button>
+          </div>
+
+          <!-- Specialist Cards -->
+          <div class="doctor-list">
+            <div class="doctor-card selected" onclick="selectDoctor(this, 'Dr. Arvind Krishnan', 'Senior Consultant – Cardiology', '₹ 800')">
+              <div class="doc-avatar">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' rx='12' fill='%23f3e2c3'/><circle cx='32' cy='24' r='11' fill='%235a1422'/><path d='M13 58 C13 41, 51 41, 51 58' fill='%235a1422'/></svg>" alt="Dr. Arvind Krishnan">
+                <span class="online-dot"></span>
+              </div>
+              <div class="doc-details">
+                <div class="doc-title-row">
+                  <h3>Dr. Arvind Krishnan</h3>
+                  <span class="rating">★ 4.9 (210)</span>
+                </div>
+                <p class="doc-qual">MD, DM (Cardiology) • 14 Years Experience</p>
+                <div class="doc-tags">
+                  <span>OPD Wing A • Room 204</span>
+                  <span class="avail-badge">Available Today</span>
+                </div>
+              </div>
+              <div class="doc-price">
+                <small>Consultation</small>
+                <strong>₹ 800</strong>
+                <span class="select-indicator">Selected ✓</span>
+              </div>
+            </div>
+
+            <div class="doctor-card" onclick="selectDoctor(this, 'Dr. Shalini Menon', 'Interventional Cardiologist', '₹ 750')">
+              <div class="doc-avatar">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' rx='12' fill='%23ebd5b3'/><circle cx='32' cy='24' r='11' fill='%238a2334'/><path d='M13 58 C13 41, 51 41, 51 58' fill='%238a2334'/></svg>" alt="Dr. Shalini Menon">
+                <span class="online-dot"></span>
+              </div>
+              <div class="doc-details">
+                <div class="doc-title-row">
+                  <h3>Dr. Shalini Menon</h3>
+                  <span class="rating">★ 4.8 (165)</span>
+                </div>
+                <p class="doc-qual">MBBS, DNB (Cardiology) • 10 Years Experience</p>
+                <div class="doc-tags">
+                  <span>OPD Wing A • Room 208</span>
+                  <span class="avail-badge">Next: 11:15 AM</span>
+                </div>
+              </div>
+              <div class="doc-price">
+                <small>Consultation</small>
+                <strong>₹ 750</strong>
+                <span class="select-indicator">Select</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 2: Date & Time Slot Selection -->
+        <section class="card fade-in">
+          <div class="card-head">
+            <div>
+              <span class="step-tag">STEP 02</span>
+              <h2>Choose Date &amp; Time Slot</h2>
+            </div>
+            <div class="visit-toggle">
+              <button class="mode-btn active" onclick="selectMode(this, 'In-Person Hospital Visit')">🏥 In-Person</button>
+              <button class="mode-btn" onclick="selectMode(this, 'Video Teleconsultation')">📹 Video Call</button>
+            </div>
+          </div>
+
+          <!-- Horizontal Date Picker -->
+          <div class="date-row">
+            <button class="date-card active" onclick="selectDate(this, 'Mon, 14 Dec 2026')">
+              <span class="day">MON</span>
+              <strong class="num">14</strong>
+              <span class="month">Dec</span>
+              <small class="slots-left">6 slots</small>
+            </button>
+            <button class="date-card" onclick="selectDate(this, 'Tue, 15 Dec 2026')">
+              <span class="day">TUE</span>
+              <strong class="num">15</strong>
+              <span class="month">Dec</span>
+              <small class="slots-left">9 slots</small>
+            </button>
+            <button class="date-card" onclick="selectDate(this, 'Wed, 16 Dec 2026')">
+              <span class="day">WED</span>
+              <strong class="num">16</strong>
+              <span class="month">Dec</span>
+              <small class="slots-left">8 slots</small>
+            </button>
+            <button class="date-card" onclick="selectDate(this, 'Thu, 17 Dec 2026')">
+              <span class="day">THU</span>
+              <strong class="num">17</strong>
+              <span class="month">Dec</span>
+              <small class="slots-left">11 slots</small>
+            </button>
+            <button class="date-card" onclick="selectDate(this, 'Fri, 18 Dec 2026')">
+              <span class="day">FRI</span>
+              <strong class="num">18</strong>
+              <span class="month">Dec</span>
+              <small class="slots-left">5 slots</small>
+            </button>
+          </div>
+
+          <!-- Morning & Evening Slots -->
+          <div class="slots-section">
+            <div class="slot-group">
+              <h4>☀️ Morning Session <span>(09:30 AM – 01:00 PM)</span></h4>
+              <div class="slot-grid">
+                <button class="slot booked" disabled>09:30 AM</button>
+                <button class="slot" onclick="selectSlot(this)">10:00 AM</button>
+                <button class="slot active" onclick="selectSlot(this)">10:30 AM</button>
+                <button class="slot" onclick="selectSlot(this)">11:00 AM</button>
+                <button class="slot" onclick="selectSlot(this)">11:30 AM</button>
+                <button class="slot booked" disabled>12:00 PM</button>
+              </div>
+            </div>
+
+            <div class="slot-group">
+              <h4>🌆 Evening Session <span>(04:30 PM – 07:30 PM)</span></h4>
+              <div class="slot-grid">
+                <button class="slot" onclick="selectSlot(this)">04:30 PM</button>
+                <button class="slot" onclick="selectSlot(this)">05:00 PM</button>
+                <button class="slot" onclick="selectSlot(this)">05:30 PM</button>
+                <button class="slot booked" disabled>06:00 PM</button>
+                <button class="slot" onclick="selectSlot(this)">06:30 PM</button>
+                <button class="slot" onclick="selectSlot(this)">07:00 PM</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 3: Patient Details -->
+        <section class="card fade-in">
+          <div class="card-head">
+            <div>
+              <span class="step-tag">STEP 03</span>
+              <h2>Patient Information</h2>
+            </div>
+            <div class="patient-type">
+              <label><input type="radio" name="ptype" checked> Existing MRN</label>
+              <label><input type="radio" name="ptype"> New Patient</label>
+            </div>
+          </div>
+
+          <form class="form-grid">
+            <div class="form-group">
+              <label>Patient MRN / ID</label>
+              <input type="text" value="MRN008742" placeholder="Enter MRN if registered">
+            </div>
+
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="input-name" value="Mr. Ramesh Kumar" oninput="updateSummaryName()">
+            </div>
+
+            <div class="form-group">
+              <label>Mobile Number (for SMS/WhatsApp Pass) *</label>
+              <input type="tel" value="+91 98401 22490">
+            </div>
+
+            <div class="form-group">
+              <label>Age &amp; Gender *</label>
+              <input type="text" value="46 Yrs / Male">
+            </div>
+
+            <div class="form-group">
+              <label>Payment Preference</label>
+              <select id="input-pay" onchange="updateSummaryPay()">
+                <option>Pay Online Now (UPI / Card)</option>
+                <option>Pay at Hospital Billing Desk</option>
+                <option>Corporate / Insurance TPA</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Referral Doctor (Optional)</label>
+              <input type="text" placeholder="e.g., Dr. S. Natarajan">
+            </div>
+
+            <div class="form-group full">
+              <label>Chief Complaint / Clinical Notes</label>
+              <textarea rows="2">Follow-up cardiac evaluation and resting ECG review.</textarea>
+            </div>
+          </form>
+        </section>
+
+      </div>
+
+      <!-- Right Column: Sticky Live Booking Summary -->
+      <aside class="right-col">
+        <div class="summary-card">
+          <div class="summary-top">
+            <span class="live-badge">● Live Slot Held (09:45)</span>
+            <h3>Appointment Summary</h3>
+          </div>
+
+          <div class="selected-doc-box">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='48' height='48' rx='10' fill='%23f3e2c3'/><circle cx='24' cy='18' r='8' fill='%235a1422'/><path d='M9 44 C9 31, 39 31, 39 44' fill='%235a1422'/></svg>" alt="Doctor">
+            <div>
+              <strong id="sum-doc">Dr. Arvind Krishnan</strong>
+              <span id="sum-dept">Senior Consultant – Cardiology</span>
+            </div>
+          </div>
+
+          <ul class="summary-details">
+            <li><span>Patient Name</span><strong id="sum-patient">Mr. Ramesh Kumar</strong></li>
+            <li><span>Appointment Date</span><strong id="sum-date">Mon, 14 Dec 2026</strong></li>
+            <li><span>Time Slot</span><strong id="sum-slot" class="highlight-text">10:30 AM</strong></li>
+            <li><span>Consultation Mode</span><strong id="sum-mode">In-Person Hospital Visit</strong></li>
+            <li><span>Location</span><strong>Wing A, 2nd Floor</strong></li>
+            <li><span>Payment Mode</span><strong id="sum-pay">Pay Online Now (UPI / Card)</strong></li>
+          </ul>
+
+          <div class="fee-breakdown">
+            <div class="fee-line"><span>Consultation Fee</span><span id="sum-fee">₹ 800</span></div>
+            <div class="fee-line"><span>Registration / Portal Fee</span><span>₹ 50</span></div>
+            <div class="fee-total"><span>Total Payable</span><strong id="sum-total">₹ 850</strong></div>
+          </div>
+
+          <a href="./confirm.html" class="btn-confirm">Confirm &amp; Generate Pass →</a>
+
+          <p class="policy-note">Free rescheduling or cancellation up to 2 hours prior to the scheduled slot.</p>
+        </div>
+      </aside>
+
+    </div>
+
+  </div>
+
+  </body>
+  </html>

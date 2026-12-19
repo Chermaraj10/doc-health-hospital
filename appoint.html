@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Health</title>
+
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png" >
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./appont.css">
+</head>
+<body>
+
+  <!--header-->
+    <header>
+        <nav class="top">
+
+            <div class="lft">
+            <div class="lftimg"><img src="./img/logoprgt.png" alt="logo">
+                <div class="nme"><h3>Doc Health <br> <span>Hospital</span></h3></div>
+                </div>
+            <div class="lfttxt">
+            <i class="fa-solid fa-stethoscope big"></i>
+            <div  >
+                <small>
+                 &ensp;&ensp; A WORLD-CLASS<br>HEALTH INSTITUTION
+                </small>
+            </div>
+            <i class="fa-solid fa-stethoscope big"></i>
+            </div>
+
+            </div>
+
+            <div class="ryts">
+            <div class="line">
+                
+               "Not every medicine is a chemical; sometimes, just someone's look is enough."
+            
+            </div>
+            <div class="ryt">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                 <i class="fa-regular fa-bell"></i>
+
+                <div><i class="fa-solid fa-circle-user"></i><span class="blc">My Accounts</span></div>
+
+               
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section>
+        <div class="whole">
+<aside class="sidebar">
+    <ul class="menu-list">
+      <li>
+        <a href="./index.html"><i class="fa-solid fa-house"></i> <span>Customer Page</span></a>
+      </li>
+     
+      <li >
+        <a href="./dashboard.html"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+      </li>
+      <li class="active">
+        <a href="./appoint.html"><i class="fa-regular fa-calendar-days"></i> <span>Appointments</span></a>
+      </li>
+      <li>
+        <a href="./patientprofile.html"><i class="fa-solid fa-user-group"></i> <span>Patients</span></a>
+      </li>
+      <li>
+        <a href="./doctor.html"><i class="fa-solid fa-user-doctor"></i> <span>Doctors & Staff</span></a>
+      </li>
+      <li>
+        <a href="./departments.html"><i class="fa-solid fa-cubes"></i> <span>Departments</span></a>
+      </li>
+      <li>
+        <a href="./service.html"><i class="fa-solid fa-hand-holding-medical"></i> <span>Services & Packages</span></a>
+      </li>
+      <li>
+        <a href="./billing.html"><i class="fa-regular fa-credit-card"></i> <span>Billing & Insurance</span></a>
+      </li>
+      <li>
+        <a href="./pharmacy.html"><i class="fa-solid fa-capsules"></i> <span>Inventory & Pharmacy</span></a>
+      </li>
+      <li>
+        <a href="./report.html"><i class="fa-solid fa-chart-simple"></i> <span>Reports & Analytics</span></a>
+      </li>
+      <li>
+        <a href="./settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+      </li>
+    </ul>
+
+  </aside>
+
+
+   <main class="dashboard-main">
+
+
+
+    
+    <!--hero section-->
+
+    <section class="hero">
+
+      <div class="herosc">
+        Appointments
+        <p class="txt">Manage Patients Appointments, doctor scudules and consulting bookings</p>
+      </div>
+
+    </section>
+
+    <section>
+      <div class="view">
+
+        <div class="items">
+          <div class="icn">
+              <i class="fa-regular fa-calendar-days big1"></i>
+          </div>
+          <div class="thing">
+            <h3 class="red">432</h3>
+            <p>TotalAppointments</p>
+            <p class="green" >+ 18%</p>
+          </div>
+        </div>
+
+        <div class="items">
+          <div class="icn">
+              <i class="fa-regular fa-square-check big1"></i>
+          </div>
+          <div class="thing">
+            <h3 class="red">386</h3>
+            <p>Confirmed</p>
+            <p >(89.4%)</p>
+          </div>
+        </div>
+
+
+               <div class="items">
+          <div class="icn">
+              <i class="fa-solid fa-hourglass-half big1"></i>
+          </div>
+          <div class="thing">
+            <h3 class="red">28</h3>
+            <p>Inprogress</p>
+            <p >(6.5%)</p>
+          </div>
+        </div>
+
+
+
+               <div class="items">
+          <div class="icn">
+             <i class="fa-regular fa-circle-xmark big1"></i>
+          </div>
+          <div class="thing">
+            <h3 class="red">10</h3>
+            <p>Cancelled</p>
+            <p >(2.3%)</p>
+          </div>
+        </div>
+
+
+
+
+               <div class="items">
+          <div class="icn">
+             <i class="fa-regular fa-clock big1"></i>
+          </div>
+          <div class="thing">
+            <h3 class="red">8</h3>
+            <p>Rescheduled</p>
+            <p >(1.8%)</p>
+          </div>
+        </div>
+
+      </div>
+
+
+    </section>
+
+
+
+    <section>
+
+      <div class="tday">
+        <span class="nam">Today's Appointment Summary</span>
+        <span class="box">05 DEC 2026 </span>
+        <div class="cont">
+
+          <div class="chart-card">
+    <div class="donut-chart"></div>
+
+    <ul class="legend">
+      <li><span class="dot" style="background: green"></span> Confirmed &ensp;386 &ensp; 89.4%</li>
+      <li><span class="dot" style="background:  #C59B27;"></span> In Progress &ensp; 28 &ensp; 6.5%</li>
+      <li><span class="dot" style="background: red"></span> Cancelled &ensp; 10 &ensp; 2.3%</li>
+      <li><span class="dot" style="background: purple"></span> Rescheduled &ensp; 8 &ensp; 1.8%</li>
+    </ul>
+  </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section>
+
+      <div class="scedule">
+          <span class="nam">Doctor Schedule</span>
+          <span class="box1">View Full Schedule</span>
+
+          <div class="date">
+            <div class="ddtt red1">
+              <p>Fri</p>
+              <p>05 Dec</p>
+            </div>
+
+
+            <div class="ddtt">
+              <p>Sat</p>
+              <p>06 Dec</p>
+            </div>
+
+
+            <div class="ddtt">
+              <p>Sun</p>
+              <p>07 Dec</p>
+            </div>
+
+
+            <div class="ddtt">
+              <p>Mon</p>
+              <p>08 Dec</p>
+            </div>
+
+
+            <div class="ddtt">
+              <p>Tue</p>
+              <p>09 Dec</p>
+            </div>
+
+
+            <div class="ddtt">
+              <p>Wed</p>
+              <p>10 Dec</p>
+            </div>
+
+
+            <div class="ddtt">
+              <p>Thu</p>
+              <p>11 Dec</p>
+            </div>
+          </div>
+
+
+
+      </div>
+
+       <!-- Bottom Operational Section -->
+    <section class="operations-grid">
+      <!-- Live Patient Triage / Queue Table -->
+      <div class="panel table-panel">
+       
+        <table class="clinical-table">
+          <thead>
+            <tr class="bk">
+              <th colspan="2">Doctor</th>
+              <th>Department</th>
+              <th>Available Slots</th>
+              <th>Status</th>
+              <th>Action</th>
+              
+            </tr>
+          </thead>
+          <tbody>
+            <tr  class="space ">
+              <td><img src="./img/mani.png" class="sml"></td>
+              <td> Dr.Raghavendra S <br>
+              MBBS,DM(cardiology)</td>
+              <td>Cardiology</td>
+              <td><span class="time">10.00AM</span>
+              <span class="time">11.00AM</span>
+            <span class="time">04.00PM</span>
+          </td>
+              <td><span class="avail"> <i class="fa-solid fa-check"></i>Available</span></td>
+
+              <td><span class="book">Book</span></td>
+            </tr>
+
+
+
+
+           <tr  class="space ">
+              <td><img src="./img/subbu.png" class="sml"></td>
+              <td> Dr.Manikandan H <br>
+              MD(Nuerology)</td>
+              <td>Nuerology</td>
+              <td><span class="time">09.30AM</span>
+              <span class="time">12.00AM</span>
+            <span class="time">03.30PM</span>
+          </td>
+              <td><span class="avail" > <i class="fa-solid fa-check"></i>  Available</span></td>
+
+              <td><span class="book">Book</span></td>
+            </tr>
+
+
+              <tr  class="space ">
+              <td><img src="./img/mani.png" class="sml"></td>
+              <td> Dr.Hariharan S <br>
+              MS(Orthopedics)</td>
+              <td>Orthopedics</td>
+              <td><span class="time">10.30AM</span>
+              <span class="time">01.00AM</span>
+            <span class="time">04.30PM</span>
+          </td>
+              <td><span class="limit"> <i class="fa-solid fa-check"></i> Limited</span></td>
+
+              <td><span class="book">Book</span></td>
+            </tr>
+
+
+
+               <tr  class="space ">
+              <td><img src="./img/subbu.png" class="sml"></td>
+              <td> Dr.Sree Hari V <br>
+              MD(Oncology)</td>
+              <td>Oncology</td>
+              <td><span class="time">11.00AM</span>
+              <span class="time">02.00AM</span>
+            <span class="time">05.00PM</span>
+          </td>
+              <td><span class="avail"> <i class="fa-solid fa-check"></i> Available</span></td>
+
+              <td><span class="book">Book</span></td>
+            </tr> 
+          </tbody>
+        </table>
+      </div>
+
+
+</section>
+
+
+
+<section class="flx">
+  <section>
+
+
+   <div class="scedule">
+          <span class="nam">Recent Appointments</span>
+          <span class="box1">View All</span>
+
+
+
+          
+       <!-- Bottom Operational Section -->
+    <section class="operations-grid">
+      <!-- Live Patient Triage / Queue Table -->
+      <div class="panel table-panel">
+       
+        <table class="clinical-table">
+          <thead>
+            <tr class="bk">
+              <th >Patient</th>
+              
+              <th>Department</th>
+              <th>Date&Time</th>
+              <th>Status</th>
+              
+            </tr>
+          </thead>
+          <tbody>
+            <tr  class="space">
+             
+              <td class="gap"> Mr Suresh k </td>
+              <td class="gap">Cardiology</td>
+
+              <td class="gap"><span class="bo">05,Dec,10.00 AM</span></td>
+
+           
+              <td class="gap"><span class="avail"> <i class="fa-solid fa-check"></i>Confirmed</span></td>
+
+            </tr>
+
+
+
+
+           <tr  class="space ">
+             
+              <td class="gap" > Mr Sudhakar K</td>
+              <td class="gap">Nuerology</td>
+              <td class="gap"><span class="bo">05,Dec,11.00 AM</span></td>
+
+            
+              <td class="gap"><span class="limit" > <i class="fa-solid fa-check"></i>  In Progress</span></td>
+
+            </tr>
+
+
+              <tr  class="space ">
+              
+              <td class="gap">Mr Mahalingam M </td>
+              <td class="gap">Orthopedics</td>
+              
+              <td class="gap"><span class="bo">05,Dec,12.30 PM</span></td>
+           
+              <td class="gap"><span class="avail"> <i class="fa-solid fa-check"></i> Confirmed</span></td>
+
+            </tr>
+
+
+
+               <tr  class="space">
+             
+              <td class="gap"> Mrs.Revathy</td>
+              <td class="gap">Oncology</td>
+              <td class="gap"><span class="bo">05,Dec,01.30 PM</span></td>
+         
+              <td class="gap"><span class="avail"> <i class="fa-solid fa-check"></i> Confirmed</span></td>
+
+              
+            </tr> 
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+    </section>
+
+
+    <section>
+
+    
+    <div class="analytics-card">
+
+        <div class="top-section">
+            <h2>Appointment Trends</h2>
+            <button>Last 7 Days </button>
+        </div>
+
+        <div class="graph-container">
+
+            <div class="scale-labels">
+                <span>500</span>
+                <span>400</span>
+                <span>300</span>
+                <span>200</span>
+                <span>100</span>
+                <span>0</span>
+            </div>
+
+            <div class="graph-area">
+
+                <div class="horizontal-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="bar-wrapper">
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:36%"></div>
+                        <span>29 Nov</span>
+                    </div>
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:44%"></div>
+                        <span>30 Nov</span>
+                    </div>
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:52%"></div>
+                        <span>01 Dec</span>
+                    </div>
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:60%"></div>
+                        <span>02 Dec</span>
+                    </div>
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:66%"></div>
+                        <span>03 Dec</span>
+                    </div>
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:72%"></div>
+                        <span>04 Dec</span>
+                    </div>
+
+                    <div class="data-column">
+                        <div class="gold-bar" style="height:82%"></div>
+                        <span>05 Dec</span>
+                    </div>
+
+                </div>
+
+                <svg class="growth-line" viewBox="0 0 700 250"
+                     preserveAspectRatio="none">
+                    <polyline points="0,165 100,130 200,100 300,70 400,53 500,30 600,12 700,-8"/>
+
+                    <g>
+                        <circle cx="0" cy="165" r="5"/>
+                        <circle cx="100" cy="130" r="5"/>
+                        <circle cx="200" cy="100" r="5"/>
+                        <circle cx="300" cy="70" r="5"/>
+                        <circle cx="400" cy="53" r="5"/>
+                        <circle cx="500" cy="30" r="5"/>
+                        <circle cx="600" cy="12" r="5"/>
+                        <circle cx="700" cy="-8" r="5"/>
+                    </g>
+                </svg>
+
+                <div class="value-tag">432</div>
+
+            </div>
+        </div>
+    </div>
+    </section>
+
+    </section>
+
+
+
+
+
+</section>
+
+  
+
+
+
+
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+</section>     
+    
+</body>
+</html>
